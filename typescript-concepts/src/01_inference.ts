@@ -6,7 +6,7 @@ let count = 0; //ts sees number
 const site = "acedevhub"; // ts sees the exact literal "acedevhub"
 const scors = [10, 20, 30];
 
-//over annotation isnt bad -> just noisy
+//over annonation isnt bad -> just noisy
 
 export function add(a: number, b: number): number {
   return a + b;
